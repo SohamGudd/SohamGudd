@@ -1,4 +1,3 @@
-## Hi there 👋
 
 <!--
 **SohamGudd/SohamGudd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +13,23 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+# 👋 Hi, I'm Soham
+
+🎓 College student | 💻 Learning to code  
+🚀 Exploring programming step by step
+
+## 🧠 What I know
+- ☕ Java  
+- 🔵 C  
+- 🗄️ SQL  
+
+## 📌 Currently
+- Improving problem-solving skills  
+- Building small projects  
+- Learning core CS concepts  
+
+## 🌱 Goal
+Become a better developer by learning and building consistently.
+
+⭐ Thanks for visiting my profile!
