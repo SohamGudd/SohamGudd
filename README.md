@@ -14,7 +14,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-# 👋 Hi, I'm Soham
+# Hi, I'm Soham
 
 🎓 College student | 💻 Learning to code  
 🚀 Exploring programming step by step
@@ -29,7 +29,5 @@ Here are some ideas to get you started:
 - Building small projects  
 - Learning core CS concepts  
 
-## 🌱 Goal
-Become a better developer by learning and building consistently.
 
 ⭐ Thanks for visiting my profile!
